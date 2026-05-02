@@ -2,3 +2,6 @@ The story start from completing the coding part of this course.
 
 Version 2:
 Then I learn about staging and commiting.
+
+Version 3:
+Then I learn more
